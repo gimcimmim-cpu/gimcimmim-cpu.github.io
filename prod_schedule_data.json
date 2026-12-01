@@ -36970,328 +36970,13 @@
         "dry": []
       },
       "prod": {
-        "div": [
-          {
-            "lot": "HCWYR12EX",
-            "qty": "12,200",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "HCWYR12EX",
-            "qty": "8,800",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "HCWYS01EX",
-            "qty": "21,000",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "MYWYC01",
-            "qty": "5,000",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "TGWYS03EX",
-            "qty": "840",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "TGWYS04EX",
-            "qty": "638",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "TGWYS04EX",
-            "qty": "202",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "HCWYR12EX",
-            "qty": "498",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "HCWYR12EX",
-            "qty": "352",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "HCWYS01EX",
-            "qty": "850",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "KDWYX04EX",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "KDWYX05EX",
-            "qty": "1,680",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DT4WYS01",
-            "qty": "840",
-            "note": "해외(10/21생산)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "NOWYA31G",
-            "qty": "22,000",
-            "note": "국내",
-            "cancer": false,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "RSWYA57R",
-            "qty": "20,000",
-            "note": "국내, FPCC303\r\nEXP 18개월",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "MYWYC01",
-            "qty": "5,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DTSWYE06",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYE07",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYX02",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYX03",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYX04",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYR09EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYF07",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "TNWYE89G",
-            "qty": "22,000",
-            "note": "중국1T, Tn-I",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "BVWYA44G",
-            "qty": "11,000",
-            "note": "국내",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYC24X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD42X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "TSWYB78X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "RSWYA57R",
-            "qty": "20,000",
-            "note": "국내, FPCC303\r\nEXP 18개월",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "MYWYC01",
-            "qty": "5,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "DTSWYE06",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYE07",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYX02",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYX03",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYX04",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYR09EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYF07",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "TNWYE89G",
-            "qty": "22,000",
-            "note": "중국1T, Tn-I",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "BVWYA44G",
-            "qty": "11,000",
-            "note": "국내",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYC24X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD42X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "TSWYB78X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -37380,356 +37065,13 @@
         "dry": []
       },
       "prod": {
-        "div": [
-          {
-            "lot": "RPWYA06X",
-            "qty": "2,000",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "PSWYU03",
-            "qty": "21,000",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "TNWYH10",
-            "qty": "850",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "NBWYY01E",
-            "qty": "238",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "NBWYY01E",
-            "qty": "602",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DFSWYG05",
-            "qty": "788",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DFSWYG05",
-            "qty": "52",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "KTWYE11EX",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTTWYC11",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DFRWYY04",
-            "qty": "1,680",
-            "note": "이라크",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "TBWYD02E",
-            "qty": "840",
-            "note": "해외, 150T",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "PHWYA11EX",
-            "qty": "190",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "PHWYA11EX",
-            "qty": "10",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYD03EX",
-            "qty": "1,680",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "TBTWYA85",
-            "qty": "42,500",
-            "note": "해외, 150T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DPLWYK02",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "TGWYR10EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "PSWYU03",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "F4WYH08",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TNWYH10",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DLHWYF01",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DT3WYM03",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYS12E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HSWYM03",
-            "qty": "21,250",
-            "note": "과테말라",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "MYWYA71F",
-            "qty": "22,000",
-            "note": "중국1T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PPWYB80X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FRWYB07X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD43X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "INWYA18G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "T4WYA56X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "TBTWYA85",
-            "qty": "42,500",
-            "note": "해외, 150T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DPLWYK02",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "TGWYR10EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "PSWYU03",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "F4WYH08",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TNWYH10",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DLHWYF01",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DT3WYM03",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYS12E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HSWYM03",
-            "qty": "21,250",
-            "note": "과테말라",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "MYWYA71F",
-            "qty": "22,000",
-            "note": "중국1T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PPWYB80X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FRWYB07X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD43X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "INWYA18G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "T4WYA56X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -37800,300 +37142,13 @@
         "dry": []
       },
       "prod": {
-        "div": [
-          {
-            "lot": "CRWYL04",
-            "qty": "67,450",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "CRWYL04",
-            "qty": "17,550",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AVWYC06",
-            "qty": "840",
-            "note": "해외(건조)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DPLWYK01",
-            "qty": "1,680",
-            "note": "이라크(10/22생산)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DFRWYY05",
-            "qty": "1,680",
-            "note": "이라크",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "DPLWYK03",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DPLWYK04",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX11",
-            "qty": "850",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYD04EX",
-            "qty": "1,680",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX08",
-            "qty": "840",
-            "note": "이라크(재분주)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX09",
-            "qty": "840",
-            "note": "이라크(재분주)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX10",
-            "qty": "840",
-            "note": "이라크(재분주)",
-            "cancer": false,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "ADWYA42R",
-            "qty": "20,000",
-            "note": "국내 FPCC305-2",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DLHWYF02.1",
-            "qty": "500",
-            "note": "RUO, Pouch포장까지\r\nGranule포장, Diluent X",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYX11",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "CRWYL04",
-            "qty": "67,450",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "CRWYL04",
-            "qty": "17,550",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DT4WYS01",
-            "qty": "21,250",
-            "note": "파키스탄",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "AVWYC06",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "127,500",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "CKWYB33F",
-            "qty": "22,000",
-            "note": "중국1T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYE66F",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "CEWYA18X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD44X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "HCWYA89X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "T4WYA57X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "ADWYA42R",
-            "qty": "20,000",
-            "note": "국내 FPCC305-2",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DLHWYF02.1",
-            "qty": "500",
-            "note": "RUO, Pouch포장까지\r\nGranule포장, Diluent X",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYX11",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "CRWYL04",
-            "qty": "67,450",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "CRWYL04",
-            "qty": "17,550",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DT4WYS01",
-            "qty": "21,250",
-            "note": "파키스탄",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "AVWYC06",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "127,500",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "CKWYB33F",
-            "qty": "22,000",
-            "note": "중국1T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYE66F",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "CEWYA18X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD44X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "HCWYA89X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "T4WYA57X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -38176,335 +37231,13 @@
         "dry": []
       },
       "prod": {
-        "div": [
-          {
-            "lot": "AAWYX08",
-            "qty": "21,000",
-            "note": "이라크(재분주)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX09",
-            "qty": "21,000",
-            "note": "이라크(재분주)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX10",
-            "qty": "21,000",
-            "note": "이라크(재분주)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYE09",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYE10",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYE11",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT03E",
-            "qty": "840",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT04E",
-            "qty": "840",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT05E",
-            "qty": "840",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT06E",
-            "qty": "840",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT07E",
-            "qty": "840",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX12",
-            "qty": "850",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYD05EX",
-            "qty": "1,680",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "AAWYX12",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DNWYD08E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DPLWYK01",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT01E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT02E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYE08",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYS01EX",
-            "qty": "21,250",
-            "note": "파키스탄",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DDWYH05",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "DDWYC96F",
-            "qty": "22,000",
-            "note": "중국1T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "NBWYD83G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DNWYA09G",
-            "qty": "11,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DGWYA09G",
-            "qty": "5,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "SRWYG18G",
-            "qty": "22,000",
-            "note": "국내",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "SYWYA09G",
-            "qty": "3,000",
-            "note": "System check Cartridge",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "KDWYA71X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "AAWYX12",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "DNWYD08E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DPLWYK01",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT01E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT02E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYE08",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYS01EX",
-            "qty": "21,250",
-            "note": "파키스탄",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DDWYH05",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "DDWYC96F",
-            "qty": "22,000",
-            "note": "중국1T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "NBWYD83G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DNWYA09G",
-            "qty": "11,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DGWYA09G",
-            "qty": "5,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "SRWYG18G",
-            "qty": "22,000",
-            "note": "국내",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "SYWYA09G",
-            "qty": "3,000",
-            "note": "System check Cartridge",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "KDWYA71X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -38569,355 +37302,13 @@
         "dry": []
       },
       "prod": {
-        "div": [
-          {
-            "lot": "DDWYH05",
-            "qty": "21,000",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX11",
-            "qty": "21,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYX12",
-            "qty": "21,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT08E",
-            "qty": "840",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT09E",
-            "qty": "840",
-            "note": "이라크",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT10E",
-            "qty": "438",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT10E",
-            "qty": "402",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT11E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYT12E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYU01E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DPLWYK02",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "INWYC11",
-            "qty": "832",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "INWYC11",
-            "qty": "8",
-            "note": "인도KIN",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYD06EX",
-            "qty": "1,680",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "TGWYR11EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYR12EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYS01EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYS02EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYR10EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYR11EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "KDWYX05EX",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HSWYM04",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "191,250",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "TNWYE90X",
-            "qty": "22,000",
-            "note": "스위스1T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "MHWYA33G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "SGWYA16G",
-            "qty": "17,200",
-            "note": "이탈리아",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "SGWYA16G",
-            "qty": "1,400",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD47X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PLWYA51X",
-            "qty": "19,600",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "PLWYA51X",
-            "qty": "2,400",
-            "note": "국내",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYD45X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
+        "div": [],
+        "ich": [],
+        "afi": [],
         "ich_hq": [],
-        "ich_th": [
-          {
-            "lot": "TGWYR11EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYR12EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYS01EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYS02EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYR10EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYR11EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "KDWYX05EX",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HSWYM04",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "191,250",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "TNWYE90X",
-            "qty": "22,000",
-            "note": "스위스1T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "MHWYA33G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "SGWYA16G",
-            "qty": "17,200",
-            "note": "이탈리아",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "SGWYA16G",
-            "qty": "1,400",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD47X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "PLWYA51X",
-            "qty": "19,600",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "PLWYA51X",
-            "qty": "2,400",
-            "note": "국내",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYD45X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -39025,335 +37416,13 @@
         ]
       },
       "prod": {
-        "div": [
-          {
-            "lot": "DFRWYX05",
-            "qty": "688",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "DFRWYX05",
-            "qty": "152",
-            "note": "인도CPC",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "DFRWYX06",
-            "qty": "840",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "DFRWYX07",
-            "qty": "840",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "NBWYY02E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DPWYA03EX",
-            "qty": "80",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DQWYA03EX",
-            "qty": "80",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DRWYA02EX",
-            "qty": "80",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "HSWYA15X",
-            "qty": "21,000",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "IFWYC17R",
-            "qty": "20,000",
-            "note": "국내, FPCC127\r\nEXP 18개월",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PHWYA11EX",
-            "qty": "3,750",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PHWYA11EX",
-            "qty": "250",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PHWYA11EX",
-            "qty": "1,000",
-            "note": "브라질",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "TGWYS03EX",
-            "qty": "21,250",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYS04EX",
-            "qty": "16,200",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYS04EX",
-            "qty": "5,050",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYR12EX",
-            "qty": "12,802",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYR12EX",
-            "qty": "8,448",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT03E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYX12",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYY01",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "FRWYB09X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "FRWYB08X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "PHWYA17G",
-            "qty": "4,952",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "PHWYA17G",
-            "qty": "48",
-            "note": "과테말라",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYD46X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "IFWYC17R",
-            "qty": "20,000",
-            "note": "국내, FPCC127\r\nEXP 18개월",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PHWYA11EX",
-            "qty": "3,750",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PHWYA11EX",
-            "qty": "250",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PHWYA11EX",
-            "qty": "1,000",
-            "note": "브라질",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "TGWYS03EX",
-            "qty": "21,250",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYS04EX",
-            "qty": "16,200",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TGWYS04EX",
-            "qty": "5,050",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYR12EX",
-            "qty": "12,802",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HCWYR12EX",
-            "qty": "8,448",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT03E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYX12",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYY01",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "FRWYB09X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "FRWYB08X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": true,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "PHWYA17G",
-            "qty": "4,952",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "PHWYA17G",
-            "qty": "48",
-            "note": "과테말라",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYD46X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -39419,272 +37488,13 @@
         ]
       },
       "prod": {
-        "div": [
-          {
-            "lot": "CRWYL05",
-            "qty": "34,950",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "CRWYL05",
-            "qty": "50,050",
-            "note": "파키스탄",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "530",
-            "note": "해외(건조)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "52",
-            "note": "인도CPC(건조)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "52",
-            "note": "인도SPARK(건조)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "206",
-            "note": "인도KIN(건조)",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DFRWYX08",
-            "qty": "840",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "DFRWYX09",
-            "qty": "840",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "DFRWYX10",
-            "qty": "840",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "DFRWYY06",
-            "qty": "840",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "DFRWYY07",
-            "qty": "840",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "LIWYA02EX",
-            "qty": "200",
-            "note": "해외 RUO, 박스포장 까지",
-            "cancer": false,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "IFWYC19R",
-            "qty": "20,000",
-            "note": "국내, FPCC127\r\nEXP 18개월",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYD03EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYD04EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "CRWYL05",
-            "qty": "34,950",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "CRWYL05",
-            "qty": "50,050",
-            "note": "파키스탄",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTTWYC11",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT04E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "127,500",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "FRWYB11X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "CRWYE05X",
-            "qty": "44,000",
-            "note": "독일",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA39X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "KDWYA73X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "IFWYC19R",
-            "qty": "20,000",
-            "note": "국내, FPCC127\r\nEXP 18개월",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYD03EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYD04EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "CRWYL05",
-            "qty": "34,950",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "CRWYL05",
-            "qty": "50,050",
-            "note": "파키스탄",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTTWYC11",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT04E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "127,500",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "FRWYB11X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "CRWYE05X",
-            "qty": "44,000",
-            "note": "독일",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "FSWYA39X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "KDWYA73X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -41078,18 +38888,6 @@
         ],
         "dry": [
           {
-            "lot": "BNP 1",
-            "qty": "500",
-            "note": "1ml",
-            "cancer": false
-          },
-          {
-            "lot": "BNP 2",
-            "qty": "500",
-            "note": "용액 1시 전달-12호기-14시작",
-            "cancer": false
-          },
-          {
             "lot": "Dengue NS1 Ag 1",
             "qty": "400",
             "note": "1 mL",
@@ -42457,286 +40255,13 @@
         ]
       },
       "prod": {
-        "div": [
-          {
-            "lot": "DTSWYE12",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYF01I",
-            "qty": "840",
-            "note": "인도Qdx",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYF02I",
-            "qty": "549",
-            "note": "인도Qdx",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYF02",
-            "qty": "291",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYF03",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYF04",
-            "qty": "740",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "DTSWYF04",
-            "qty": "100",
-            "note": "국내",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "MHWYD10E",
-            "qty": "120",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "FOWYA08X",
-            "qty": "21,800",
-            "note": "체코",
-            "cancer": true,
-            "site": null
-          },
-          {
-            "lot": "FOWYA08X",
-            "qty": "1,200",
-            "note": "해외",
-            "cancer": true,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "TBWYD02E",
-            "qty": "21,250",
-            "note": "해외, 150T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DFRWYY02",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYY03",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT08E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT09E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DPLWYK03",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DPLWYK04",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HSWYM05",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "191,250",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "NOWYA31G",
-            "qty": "22,000",
-            "note": "국내",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD48X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FRWYB10X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "TTWYA36X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "LHWYA31X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "TBWYD02E",
-            "qty": "21,250",
-            "note": "해외, 150T",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "DFRWYY02",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYY03",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT08E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT09E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DPLWYK03",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DPLWYK04",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HSWYM05",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "191,250",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "NOWYA31G",
-            "qty": "22,000",
-            "note": "국내",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD48X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FRWYB10X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": true,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "TTWYA36X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "LHWYA31X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -42814,391 +40339,13 @@
         ]
       },
       "prod": {
-        "div": [
-          {
-            "lot": "VEWYU02E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYU03E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYU04E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYU05E",
-            "qty": "206",
-            "note": "인도KIN",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYU05E",
-            "qty": "634",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYU06E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWYU07E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "AAWYD05EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYD06EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DTSWYE09",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYE10",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYE11",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT05E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT06E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT10E",
-            "qty": "11,200",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT10E",
-            "qty": "10,050",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "13,500",
-            "note": "해외, 10/28분주",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "1,300",
-            "note": "인도CPC 10/28분주",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "1,300",
-            "note": "인도SPARK 10/28분주",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "5,150",
-            "note": "인도KIN 10/28분주",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HSWYM06",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "KDWYA72X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "ACWYA44G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD49X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FOWYA08X",
-            "qty": "18,200",
-            "note": "체코",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "FOWYA08X",
-            "qty": "1,200",
-            "note": "해외",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "RPWYA06X",
-            "qty": "2,000",
-            "note": "해외,RUO포장",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "TNWYE92G",
-            "qty": "22,000",
-            "note": "국내",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TBWYA52G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "AAWYD05EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWYD06EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "DTSWYE09",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYE10",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DTSWYE11",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT05E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT06E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT10E",
-            "qty": "11,200",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT10E",
-            "qty": "10,050",
-            "note": "인도CPC",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "13,500",
-            "note": "해외, 10/28분주",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "1,300",
-            "note": "인도CPC 10/28분주",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "1,300",
-            "note": "인도SPARK 10/28분주",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "ACWYF04E",
-            "qty": "5,150",
-            "note": "인도KIN 10/28분주",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "HSWYM06",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "KDWYA72X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "ACWYA44G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYD49X",
-            "qty": "22,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FOWYA08X",
-            "qty": "18,200",
-            "note": "체코",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "FOWYA08X",
-            "qty": "1,200",
-            "note": "해외",
-            "cancer": true,
-            "site": "hq"
-          },
-          {
-            "lot": "RPWYA06X",
-            "qty": "2,000",
-            "note": "해외,RUO포장",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "TNWYE92G",
-            "qty": "22,000",
-            "note": "국내",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TBWYA52G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -43222,363 +40369,13 @@
         ]
       },
       "prod": {
-        "div": [
-          {
-            "lot": "AAWYD07EX",
-            "qty": "1,680",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYD08EX",
-            "qty": "1,680",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYD09EX",
-            "qty": "802",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYD09EXI",
-            "qty": "878",
-            "note": "인도Qdx",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "AAWYD10EX",
-            "qty": "1,680",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          }
-        ],
-        "ich": [
-          {
-            "lot": "DPWYA03EX",
-            "qty": "2,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DQWYA03EX",
-            "qty": "2,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DRWYA02EX",
-            "qty": "2,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "LIWYA02EX",
-            "qty": "5,000",
-            "note": "해외 RUO, 박스포장 까지",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VEWYT07E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYY04",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYY05",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT11E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT12E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "INWYC11",
-            "qty": "21,050",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "INWYC11",
-            "qty": "200",
-            "note": "인도KIN",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi": [
-          {
-            "lot": "CRWYE06X",
-            "qty": "44,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "TNWYE91X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VHWYA04X",
-            "qty": "3,000",
-            "note": "해외, 12T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA40X.1",
-            "qty": "3,000",
-            "note": "연구용, RUO, 파우치포장",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA40X.2",
-            "qty": "1,500",
-            "note": "연구용, RUO, 파우치포장",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA40X.3",
-            "qty": "3,000",
-            "note": "연구용, RUO, 파우치포장",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA40X.4",
-            "qty": "1,500",
-            "note": "연구용, RUO, 파우치포장",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "TBWYA53G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "FMWYA37G",
-            "qty": "7,000",
-            "note": "해외, ez-Tracker",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "AUWYA29G",
-            "qty": "5,000",
-            "note": "해외, ez-Tracker",
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "ich_hq": [
-          {
-            "lot": "DPWYA03EX",
-            "qty": "2,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DQWYA03EX",
-            "qty": "2,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DRWYA02EX",
-            "qty": "2,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "LIWYA02EX",
-            "qty": "5,000",
-            "note": "해외 RUO, 박스포장 까지",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "ich_th": [
-          {
-            "lot": "VEWYT07E",
-            "qty": "21,250",
-            "note": "이라크",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYY04",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "DFRWYY05",
-            "qty": "42,500",
-            "note": "이라크",
-            "cancer": true,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT11E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWYT12E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "INWYC11",
-            "qty": "21,050",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "INWYC11",
-            "qty": "200",
-            "note": "인도KIN",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "170,000",
-            "qty": null,
-            "note": null,
-            "cancer": false,
-            "site": "th"
-          }
-        ],
-        "afi_hq": [
-          {
-            "lot": "CRWYE06X",
-            "qty": "44,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "TNWYE91X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "VHWYA04X",
-            "qty": "3,000",
-            "note": "해외, 12T",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA40X.1",
-            "qty": "3,000",
-            "note": "연구용, RUO, 파우치포장",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA40X.2",
-            "qty": "1,500",
-            "note": "연구용, RUO, 파우치포장",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA40X.3",
-            "qty": "3,000",
-            "note": "연구용, RUO, 파우치포장",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FSWYA40X.4",
-            "qty": "1,500",
-            "note": "연구용, RUO, 파우치포장",
-            "cancer": false,
-            "site": "hq"
-          }
-        ],
-        "afi_th": [
-          {
-            "lot": "TBWYA53G",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "FMWYA37G",
-            "qty": "7,000",
-            "note": "해외, ez-Tracker",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "AUWYA29G",
-            "qty": "5,000",
-            "note": "해외, ez-Tracker",
-            "cancer": false,
-            "site": "th"
-          }
-        ]
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
       },
       "gran": []
     },
@@ -46358,7 +43155,7 @@
           {
             "lot": "Total Anti-Infliximab 국내용  2",
             "qty": "250",
-            "note": null,
+            "note": "냉동고 23일 5호기",
             "cancer": false
           }
         ]
@@ -47202,7 +43999,7 @@
           {
             "lot": "Etanercept 2",
             "qty": "400",
-            "note": null,
+            "note": "냉동고-30일-5호기",
             "cancer": false
           },
           {
@@ -47214,7 +44011,7 @@
           {
             "lot": "CARDIAC 2",
             "qty": "1,100",
-            "note": null,
+            "note": "냉동고-27일-5호기",
             "cancer": false
           }
         ]
@@ -47456,7 +44253,7 @@
             "cancer": false
           },
           {
-            "lot": "HOCOWK71_2027.11",
+            "lot": "HOCOWK72_2027.11(국내)",
             "qty": "75",
             "note": "국내 포장",
             "cancer": false
@@ -47474,6 +44271,18 @@
             "qty": "30 mL",
             "note": "Granule 분주-3호기",
             "cancer": true
+          },
+          {
+            "lot": "BNP 1",
+            "qty": "500",
+            "note": "1ml",
+            "cancer": false
+          },
+          {
+            "lot": "BNP 2",
+            "qty": "500",
+            "note": "용액 2시 전달-5호기",
+            "cancer": false
           }
         ]
       },
@@ -47862,6 +44671,12 @@
             "cancer": false
           },
           {
+            "lot": "HQCOWX01H_2027.09",
+            "qty": "32",
+            "note": "ALCIS hs cTn-I control",
+            "cancer": false
+          },
+          {
             "lot": "RSCWK19_2027.06",
             "qty": "30",
             "note": "QC 10",
@@ -47873,16 +44688,37 @@
       "prod": {
         "div": [
           {
-            "lot": "MAWLK03EX",
-            "qty": "21,000",
+            "lot": "CRWLL09",
+            "qty": "85,000",
             "note": "해외",
             "cancer": false,
             "site": null
           },
           {
-            "lot": "PSWLU06",
-            "qty": "21,000",
+            "lot": "MAWLK03EX",
+            "qty": "19,500",
             "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "MAWLK03EX",
+            "qty": "1,500",
+            "note": "국내",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "PSWLU06",
+            "qty": "10,750",
+            "note": "해외",
+            "cancer": true,
+            "site": null
+          },
+          {
+            "lot": "PSWLU06",
+            "qty": "10,500",
+            "note": "국내",
             "cancer": true,
             "site": null
           },
@@ -47980,13 +44816,6 @@
             "site": "th"
           },
           {
-            "lot": "MAWLK03EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "HSWKM12",
             "qty": "21,250",
             "note": "과테말라",
@@ -47994,9 +44823,9 @@
             "site": "th"
           },
           {
-            "lot": "CAWLV08AC",
-            "qty": "63,750",
-            "note": "중국 200T\r\n12/18까지 입고",
+            "lot": "CRWLL09",
+            "qty": "85,000",
+            "note": "해외",
             "cancer": false,
             "site": "th"
           },
@@ -48012,7 +44841,7 @@
           {
             "lot": "CRWKE17X",
             "qty": "44,000",
-            "note": "해외",
+            "note": "체코",
             "cancer": false,
             "site": "hq"
           },
@@ -48070,13 +44899,6 @@
             "site": "th"
           },
           {
-            "lot": "MAWLK03EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "HSWKM12",
             "qty": "21,250",
             "note": "과테말라",
@@ -48084,9 +44906,9 @@
             "site": "th"
           },
           {
-            "lot": "CAWLV08AC",
-            "qty": "63,750",
-            "note": "중국 200T\r\n12/18까지 입고",
+            "lot": "CRWLL09",
+            "qty": "85,000",
+            "note": "해외",
             "cancer": false,
             "site": "th"
           },
@@ -48102,7 +44924,7 @@
           {
             "lot": "CRWKE17X",
             "qty": "44,000",
-            "note": "해외",
+            "note": "체코",
             "cancer": false,
             "site": "hq"
           },
@@ -48146,9 +44968,28 @@
             "qty": "10",
             "note": null,
             "cancer": false
+          },
+          {
+            "lot": "STCOWG13_2027.07",
+            "qty": "5",
+            "note": null,
+            "cancer": false
           }
         ],
-        "dry": []
+        "dry": [
+          {
+            "lot": "연구용 1",
+            "qty": "150*2",
+            "note": "박가현사원",
+            "cancer": false
+          },
+          {
+            "lot": "연구용 2",
+            "qty": "150*2",
+            "note": null,
+            "cancer": false
+          }
+        ]
       },
       "prod": {
         "div": [
@@ -48532,6 +45373,18 @@
             "qty": "200",
             "note": "26까지",
             "cancer": false
+          },
+          {
+            "lot": "DDCAWY55_2027.10",
+            "qty": "10",
+            "note": "별지 교체",
+            "cancer": false
+          },
+          {
+            "lot": "MPWKB02",
+            "qty": "35",
+            "note": "QC 3",
+            "cancer": false
           }
         ],
         "dry": []
@@ -48562,7 +45415,7 @@
           {
             "lot": "AAWKF02EX",
             "qty": "1,680",
-            "note": "해외",
+            "note": "브라질",
             "cancer": false,
             "site": null
           }
@@ -48765,7 +45618,20 @@
     },
     "2026-11-30": {
       "std": {
-        "pack": [],
+        "pack": [
+          {
+            "lot": "AACOWX49_2027.09",
+            "qty": "300",
+            "note": null,
+            "cancer": false
+          },
+          {
+            "lot": "DNCOWF19_2027.06",
+            "qty": "2",
+            "note": null,
+            "cancer": false
+          }
+        ],
         "dry": []
       },
       "prod": {
@@ -48817,6 +45683,13 @@
             "qty": "1,680",
             "note": "이라크(12/2조립)",
             "cancer": true,
+            "site": null
+          },
+          {
+            "lot": "VBWKA01E",
+            "qty": "120",
+            "note": "RUO, BOX포장, 노티스카드 투입",
+            "cancer": false,
             "site": null
           }
         ],
@@ -48901,23 +45774,9 @@
             "site": "hq"
           },
           {
-            "lot": "FDZBA25G",
-            "qty": "10,000",
-            "note": "해외,에이징 EXP 3개월 후 적용",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FNWKA33G",
-            "qty": "960",
-            "note": "이탈리아",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FNWKA33G",
-            "qty": "2,040",
-            "note": "해외",
+            "lot": "WAWKA51F",
+            "qty": "11,000",
+            "note": "국내",
             "cancer": false,
             "site": "hq"
           },
@@ -49061,23 +45920,9 @@
             "site": "hq"
           },
           {
-            "lot": "FDZBA25G",
-            "qty": "10,000",
-            "note": "해외,에이징 EXP 3개월 후 적용",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FNWKA33G",
-            "qty": "960",
-            "note": "이탈리아",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "FNWKA33G",
-            "qty": "2,040",
-            "note": "해외",
+            "lot": "WAWKA51F",
+            "qty": "11,000",
+            "note": "국내",
             "cancer": false,
             "site": "hq"
           },
@@ -49145,13 +45990,62 @@
     },
     "2026-12-02": {
       "std": {
-        "pack": [],
+        "pack": [
+          {
+            "lot": "DVZ261114",
+            "qty": null,
+            "note": null,
+            "cancer": false
+          },
+          {
+            "lot": "DDCOWY55",
+            "qty": "20",
+            "note": null,
+            "cancer": false
+          },
+          {
+            "lot": "AACOWX49",
+            "qty": "10",
+            "note": null,
+            "cancer": false
+          },
+          {
+            "lot": "CHCOWY21",
+            "qty": "1",
+            "note": null,
+            "cancer": false
+          },
+          {
+            "lot": "HOCOWK71",
+            "qty": "2",
+            "note": null,
+            "cancer": false
+          },
+          {
+            "lot": "VDCOWF23",
+            "qty": "1",
+            "note": null,
+            "cancer": false
+          },
+          {
+            "lot": "FMCOWH32",
+            "qty": "1",
+            "note": "Boditech Infliximab Control",
+            "cancer": false
+          },
+          {
+            "lot": "FICOWG22",
+            "qty": "1",
+            "note": "Boditech Anti-Infliximab Control",
+            "cancer": false
+          }
+        ],
         "dry": []
       },
       "prod": {
         "div": [
           {
-            "lot": "CRWLL09",
+            "lot": "CRWLL10",
             "qty": "85,000",
             "note": "해외",
             "cancer": false,
@@ -49244,13 +46138,6 @@
             "site": "hq"
           },
           {
-            "lot": "CRWLL09",
-            "qty": "85,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "HCWKS08EX",
             "qty": "21,250",
             "note": "해외",
@@ -49258,15 +46145,29 @@
             "site": "th"
           },
           {
-            "lot": "PSWLU06",
-            "qty": "21,250",
+            "lot": "PHWKA12EX",
+            "qty": "5,000",
             "note": "해외",
-            "cancer": true,
+            "cancer": false,
             "site": "th"
           },
           {
-            "lot": "PHWKA12EX",
-            "qty": "5,000",
+            "lot": "MAWLK03EX",
+            "qty": "19,750",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "MAWLK03EX",
+            "qty": "1,500",
+            "note": "국내",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "CRWLL10",
+            "qty": "85,000",
             "note": "해외",
             "cancer": false,
             "site": "th"
@@ -49348,13 +46249,6 @@
         ],
         "ich_th": [
           {
-            "lot": "CRWLL09",
-            "qty": "85,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "HCWKS08EX",
             "qty": "21,250",
             "note": "해외",
@@ -49362,15 +46256,29 @@
             "site": "th"
           },
           {
-            "lot": "PSWLU06",
-            "qty": "21,250",
+            "lot": "PHWKA12EX",
+            "qty": "5,000",
             "note": "해외",
-            "cancer": true,
+            "cancer": false,
             "site": "th"
           },
           {
-            "lot": "PHWKA12EX",
-            "qty": "5,000",
+            "lot": "MAWLK03EX",
+            "qty": "19,750",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "MAWLK03EX",
+            "qty": "1,500",
+            "note": "국내",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "CRWLL10",
+            "qty": "85,000",
             "note": "해외",
             "cancer": false,
             "site": "th"
@@ -49539,7 +46447,7 @@
             "site": "hq"
           },
           {
-            "lot": "CAWLV09AC",
+            "lot": "CAWLV08AC",
             "qty": "63,750",
             "note": "중국 200T\r\n12/18까지 입고",
             "cancer": false,
@@ -49553,10 +46461,17 @@
             "site": "th"
           },
           {
-            "lot": "DT4WKS04",
-            "qty": "21,250",
-            "note": "과테말라",
-            "cancer": false,
+            "lot": "PSWLU06",
+            "qty": "10,750",
+            "note": "해외",
+            "cancer": true,
+            "site": "th"
+          },
+          {
+            "lot": "PSWLU06",
+            "qty": "10,500",
+            "note": "국내",
+            "cancer": true,
             "site": "th"
           },
           {
@@ -49636,7 +46551,7 @@
         ],
         "ich_th": [
           {
-            "lot": "CAWLV09AC",
+            "lot": "CAWLV08AC",
             "qty": "63,750",
             "note": "중국 200T\r\n12/18까지 입고",
             "cancer": false,
@@ -49650,10 +46565,17 @@
             "site": "th"
           },
           {
-            "lot": "DT4WKS04",
-            "qty": "21,250",
-            "note": "과테말라",
-            "cancer": false,
+            "lot": "PSWLU06",
+            "qty": "10,750",
+            "note": "해외",
+            "cancer": true,
+            "site": "th"
+          },
+          {
+            "lot": "PSWLU06",
+            "qty": "10,500",
+            "note": "국내",
+            "cancer": true,
             "site": "th"
           },
           {
@@ -49737,7 +46659,7 @@
           {
             "lot": "AAWLF03EX",
             "qty": "1,680",
-            "note": "해외",
+            "note": "브라질",
             "cancer": false,
             "site": null
           },
@@ -49761,23 +46683,16 @@
             "note": "해외",
             "cancer": false,
             "site": null
-          },
-          {
-            "lot": "KDWLX11EX",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "C1WLB08EX",
-            "qty": "400",
-            "note": "해외",
-            "cancer": true,
-            "site": null
           }
         ],
         "ich": [
+          {
+            "lot": "SRWLF08",
+            "qty": "10,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
           {
             "lot": "AAWKE11EX",
             "qty": "21,250",
@@ -49789,13 +46704,6 @@
             "lot": "AAWKE12EX",
             "qty": "21,250",
             "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "CAWLV10AC",
-            "qty": "63,750",
-            "note": "중국 200T\r\n12/18까지 입고",
             "cancer": false,
             "site": "th"
           },
@@ -49824,6 +46732,27 @@
             "lot": "DT4WKS06",
             "qty": "21,250",
             "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWKF01EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWKF02EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "DT4WKS04",
+            "qty": "21,250",
+            "note": "과테말라",
             "cancer": false,
             "site": "th"
           },
@@ -49859,13 +46788,35 @@
           },
           {
             "lot": "FSWLA41X",
-            "qty": "22,000",
+            "qty": "14,656",
             "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "FSWLA41X",
+            "qty": "2,544",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "FSWLA41X",
+            "qty": "4,800",
+            "note": "국내",
             "cancer": false,
             "site": "th"
           }
         ],
-        "ich_hq": [],
+        "ich_hq": [
+          {
+            "lot": "SRWLF08",
+            "qty": "10,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          }
+        ],
         "ich_th": [
           {
             "lot": "AAWKE11EX",
@@ -49878,13 +46829,6 @@
             "lot": "AAWKE12EX",
             "qty": "21,250",
             "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "CAWLV10AC",
-            "qty": "63,750",
-            "note": "중국 200T\r\n12/18까지 입고",
             "cancer": false,
             "site": "th"
           },
@@ -49913,6 +46857,27 @@
             "lot": "DT4WKS06",
             "qty": "21,250",
             "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWKF01EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWKF02EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "DT4WKS04",
+            "qty": "21,250",
+            "note": "과테말라",
             "cancer": false,
             "site": "th"
           },
@@ -49950,8 +46915,22 @@
           },
           {
             "lot": "FSWLA41X",
-            "qty": "22,000",
+            "qty": "14,656",
             "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "FSWLA41X",
+            "qty": "2,544",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "FSWLA41X",
+            "qty": "4,800",
+            "note": "국내",
             "cancer": false,
             "site": "th"
           }
@@ -49985,6 +46964,41 @@
             "qty": "200",
             "note": "해외,RUO",
             "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "TBWXA11Y",
+            "qty": "400",
+            "note": "해외, 6ml",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "KVWLA03",
+            "qty": "40",
+            "note": "RUO, 해외, 5ml",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "ZKWLA03E",
+            "qty": "40",
+            "note": "RUO, 해외, 5ml",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "KDWLX11EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "C1WLB08EX",
+            "qty": "400",
+            "note": "해외",
+            "cancer": true,
             "site": null
           },
           {
@@ -50025,13 +47039,6 @@
             "site": "th"
           },
           {
-            "lot": "ACWLF07E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "MHWLD11E",
             "qty": "21,250",
             "note": "해외",
@@ -50046,16 +47053,9 @@
             "site": "th"
           },
           {
-            "lot": "AAWKF01EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "AAWKF02EX",
-            "qty": "21,250",
-            "note": "해외",
+            "lot": "CAWLV09AC",
+            "qty": "63,750",
+            "note": "중국 200T\r\n12/18까지 입고",
             "cancer": false,
             "site": "th"
           },
@@ -50069,16 +47069,9 @@
         ],
         "afi": [
           {
-            "lot": "TSWLB87X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "WAWLA51F",
-            "qty": "11,000",
-            "note": "국내",
+            "lot": "FDZCA25G",
+            "qty": "10,000",
+            "note": "해외,에이징 EXP 3개월 후 적용",
             "cancer": false,
             "site": "hq"
           },
@@ -50093,6 +47086,20 @@
             "lot": "PKWLA05G",
             "qty": "5,000",
             "note": "해외, IVDR, 노티스카드",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "T4WLA60X",
+            "qty": "22,000",
+            "note": "이라크",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "T4WLA61X",
+            "qty": "22,000",
+            "note": "이라크",
             "cancer": false,
             "site": "hq"
           },
@@ -50143,13 +47150,6 @@
             "site": "th"
           },
           {
-            "lot": "ACWLF07E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "MHWLD11E",
             "qty": "21,250",
             "note": "해외",
@@ -50164,16 +47164,9 @@
             "site": "th"
           },
           {
-            "lot": "AAWKF01EX",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "AAWKF02EX",
-            "qty": "21,250",
-            "note": "해외",
+            "lot": "CAWLV09AC",
+            "qty": "63,750",
+            "note": "중국 200T\r\n12/18까지 입고",
             "cancer": false,
             "site": "th"
           },
@@ -50187,16 +47180,9 @@
         ],
         "afi_hq": [
           {
-            "lot": "TSWLB87X",
-            "qty": "44,000",
-            "note": "이라크",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "WAWLA51F",
-            "qty": "11,000",
-            "note": "국내",
+            "lot": "FDZCA25G",
+            "qty": "10,000",
+            "note": "해외,에이징 EXP 3개월 후 적용",
             "cancer": false,
             "site": "hq"
           },
@@ -50211,6 +47197,20 @@
             "lot": "PKWLA05G",
             "qty": "5,000",
             "note": "해외, IVDR, 노티스카드",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "T4WLA60X",
+            "qty": "22,000",
+            "note": "이라크",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "T4WLA61X",
+            "qty": "22,000",
+            "note": "이라크",
             "cancer": false,
             "site": "hq"
           }
@@ -50272,22 +47272,36 @@
           {
             "lot": "AAWLF09EX",
             "qty": "1,680",
-            "note": "해외",
+            "note": "과테말라",
             "cancer": false,
             "site": null
           },
           {
             "lot": "AAWLF10EX",
             "qty": "1,680",
-            "note": "해외",
+            "note": "과테말라",
             "cancer": false,
             "site": null
           },
           {
-            "lot": "DT3WLM10",
-            "qty": "1,680",
-            "note": "해외",
-            "cancer": false,
+            "lot": "FOWLA09X",
+            "qty": "14,800",
+            "note": "체코(1.5 O-ring)",
+            "cancer": true,
+            "site": null
+          },
+          {
+            "lot": "FOWLA09X",
+            "qty": "4,800",
+            "note": "해외(1.5 O-ring)",
+            "cancer": true,
+            "site": null
+          },
+          {
+            "lot": "FOWLA09X",
+            "qty": "2,400",
+            "note": "국내(1.4 O-ring)",
+            "cancer": true,
             "site": null
           }
         ],
@@ -50315,13 +47329,6 @@
           },
           {
             "lot": "DTSWKG04",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "NBWKY05E",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -50356,6 +47363,13 @@
             "site": "th"
           },
           {
+            "lot": "ACWLF07E",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
             "lot": "170,000",
             "qty": null,
             "note": null,
@@ -50365,9 +47379,9 @@
         ],
         "afi": [
           {
-            "lot": "CKWLB36F",
-            "qty": "22,000",
-            "note": "국내",
+            "lot": "TSWLB87X",
+            "qty": "44,000",
+            "note": "이라크",
             "cancer": false,
             "site": "hq"
           },
@@ -50382,20 +47396,6 @@
             "lot": "FMZAA38G",
             "qty": "12,600",
             "note": "이탈리아,에이징 1개월",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AVWLA44G",
-            "qty": "11,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AVWLA44G",
-            "qty": "11,000",
-            "note": "국내",
             "cancer": false,
             "site": "hq"
           },
@@ -50460,13 +47460,6 @@
             "site": "th"
           },
           {
-            "lot": "NBWKY05E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "DFRWLK01",
             "qty": "42,500",
             "note": "이라크",
@@ -50495,6 +47488,13 @@
             "site": "th"
           },
           {
+            "lot": "ACWLF07E",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
             "lot": "170,000",
             "qty": null,
             "note": null,
@@ -50504,9 +47504,9 @@
         ],
         "afi_hq": [
           {
-            "lot": "CKWLB36F",
-            "qty": "22,000",
-            "note": "국내",
+            "lot": "TSWLB87X",
+            "qty": "44,000",
+            "note": "이라크",
             "cancer": false,
             "site": "hq"
           },
@@ -50521,20 +47521,6 @@
             "lot": "FMZAA38G",
             "qty": "12,600",
             "note": "이탈리아,에이징 1개월",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AVWLA44G",
-            "qty": "11,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AVWLA44G",
-            "qty": "11,000",
-            "note": "국내",
             "cancer": false,
             "site": "hq"
           },
@@ -50580,13 +47566,6 @@
       "prod": {
         "div": [
           {
-            "lot": "CRWLL10",
-            "qty": "85,000",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
             "lot": "DPLWLK10",
             "qty": "840",
             "note": "해외",
@@ -50596,6 +47575,13 @@
           {
             "lot": "PWWLH09EX",
             "qty": "2,100",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "DT3WLM10",
+            "qty": "1,680",
             "note": "해외",
             "cancer": false,
             "site": null
@@ -50617,13 +47603,6 @@
             "site": "hq"
           },
           {
-            "lot": "CRWLL10",
-            "qty": "85,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "DPLWKK08",
             "qty": "21,250",
             "note": "해외",
@@ -50632,6 +47611,20 @@
           },
           {
             "lot": "DT3WLM08",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "CAWLV10AC",
+            "qty": "63,750",
+            "note": "중국 200T\r\n12/18까지 입고",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "NBWKY05E",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -50647,30 +47640,44 @@
         ],
         "afi": [
           {
-            "lot": "AAWLE78F",
-            "qty": "22,000",
-            "note": "기기검사용",
+            "lot": "AVWLA44G",
+            "qty": "11,000",
+            "note": "해외",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "AAWLE77F",
-            "qty": "22,000",
-            "note": "기기검사용",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DDWLC98F",
-            "qty": "22,000",
+            "lot": "AVWLA44G",
+            "qty": "11,000",
             "note": "국내",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "AAWLC31X",
+            "lot": "T4WLA62X",
             "qty": "22,000",
             "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "T4WLA63X",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "AAWLC31X",
+            "qty": "14,800",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLC31X",
+            "qty": "7,200",
+            "note": "이탈리아",
             "cancer": false,
             "site": "th"
           },
@@ -50700,13 +47707,6 @@
         ],
         "ich_th": [
           {
-            "lot": "CRWLL10",
-            "qty": "85,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "DPLWKK08",
             "qty": "21,250",
             "note": "해외",
@@ -50715,6 +47715,20 @@
           },
           {
             "lot": "DT3WLM08",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "CAWLV10AC",
+            "qty": "63,750",
+            "note": "중국 200T\r\n12/18까지 입고",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "NBWKY05E",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -50730,23 +47744,30 @@
         ],
         "afi_hq": [
           {
-            "lot": "AAWLE78F",
-            "qty": "22,000",
-            "note": "기기검사용",
+            "lot": "AVWLA44G",
+            "qty": "11,000",
+            "note": "해외",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "AAWLE77F",
-            "qty": "22,000",
-            "note": "기기검사용",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "DDWLC98F",
-            "qty": "22,000",
+            "lot": "AVWLA44G",
+            "qty": "11,000",
             "note": "국내",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "T4WLA62X",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "T4WLA63X",
+            "qty": "22,000",
+            "note": "해외",
             "cancer": false,
             "site": "hq"
           }
@@ -50754,8 +47775,15 @@
         "afi_th": [
           {
             "lot": "AAWLC31X",
-            "qty": "22,000",
+            "qty": "14,800",
             "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLC31X",
+            "qty": "7,200",
+            "note": "이탈리아",
             "cancer": false,
             "site": "th"
           },
@@ -50789,13 +47817,6 @@
             "qty": "21,000",
             "note": "해외",
             "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "PSWLU07",
-            "qty": "21,000",
-            "note": "해외",
-            "cancer": true,
             "site": null
           },
           {
@@ -50843,6 +47864,20 @@
         ],
         "ich": [
           {
+            "lot": "KVWLA03",
+            "qty": "1,000",
+            "note": "해외, RUO",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "ZKWLA03E",
+            "qty": "1,000",
+            "note": "해외, RUO",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
             "lot": "DDWLH07",
             "qty": "21,250",
             "note": "해외",
@@ -50893,8 +47928,15 @@
           },
           {
             "lot": "CPWLF07Z",
-            "qty": "21,250",
+            "qty": "18,750",
             "note": "해외",
+            "cancer": true,
+            "site": "th"
+          },
+          {
+            "lot": "CPWLF07Z",
+            "qty": "2,500",
+            "note": "국내",
             "cancer": true,
             "site": "th"
           },
@@ -50915,21 +47957,42 @@
         ],
         "afi": [
           {
-            "lot": "TQWLB22G",
-            "qty": "22,000",
-            "note": "T-QC Cartridge",
-            "cancer": false,
+            "lot": "FOWLA09X",
+            "qty": "14,800",
+            "note": "체코",
+            "cancer": true,
             "site": "hq"
           },
           {
-            "lot": "CRWLE19X",
-            "qty": "44,000",
+            "lot": "FOWLA09X",
+            "qty": "4,800",
             "note": "해외",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "FOWLA09X",
+            "qty": "2,400",
+            "note": "국내",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "AAWLE78F",
+            "qty": "22,000",
+            "note": "기기검사용",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "F4WLA90G",
+            "lot": "AAWLE77F",
+            "qty": "22,000",
+            "note": "기기검사용",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "PPWLB82X",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
@@ -50943,7 +48006,22 @@
             "site": "th"
           }
         ],
-        "ich_hq": [],
+        "ich_hq": [
+          {
+            "lot": "KVWLA03",
+            "qty": "1,000",
+            "note": "해외, RUO",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "ZKWLA03E",
+            "qty": "1,000",
+            "note": "해외, RUO",
+            "cancer": false,
+            "site": "hq"
+          }
+        ],
         "ich_th": [
           {
             "lot": "DDWLH07",
@@ -50996,8 +48074,15 @@
           },
           {
             "lot": "CPWLF07Z",
-            "qty": "21,250",
+            "qty": "18,750",
             "note": "해외",
+            "cancer": true,
+            "site": "th"
+          },
+          {
+            "lot": "CPWLF07Z",
+            "qty": "2,500",
+            "note": "국내",
             "cancer": true,
             "site": "th"
           },
@@ -51018,23 +48103,44 @@
         ],
         "afi_hq": [
           {
-            "lot": "TQWLB22G",
+            "lot": "FOWLA09X",
+            "qty": "14,800",
+            "note": "체코",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "FOWLA09X",
+            "qty": "4,800",
+            "note": "해외",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "FOWLA09X",
+            "qty": "2,400",
+            "note": "국내",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "AAWLE78F",
             "qty": "22,000",
-            "note": "T-QC Cartridge",
+            "note": "기기검사용",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "CRWLE19X",
-            "qty": "44,000",
-            "note": "해외",
+            "lot": "AAWLE77F",
+            "qty": "22,000",
+            "note": "기기검사용",
             "cancer": false,
             "site": "hq"
           }
         ],
         "afi_th": [
           {
-            "lot": "F4WLA90G",
+            "lot": "PPWLB82X",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
@@ -51082,14 +48188,14 @@
           {
             "lot": "AAWLF11EX",
             "qty": "1,680",
-            "note": "해외",
+            "note": "과테말라",
             "cancer": false,
             "site": null
           },
           {
             "lot": "AAWLF12EX",
             "qty": "1,680",
-            "note": "해외",
+            "note": "과테말라",
             "cancer": false,
             "site": null
           },
@@ -51131,10 +48237,10 @@
             "site": "th"
           },
           {
-            "lot": "PSWLU07",
+            "lot": "DDWLH08",
             "qty": "21,250",
             "note": "해외",
-            "cancer": true,
+            "cancer": false,
             "site": "th"
           },
           {
@@ -51182,35 +48288,21 @@
         ],
         "afi": [
           {
-            "lot": "AUZBA30G",
-            "qty": "6,000",
-            "note": "이탈리아, EXP 2개월 후 적용",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AUZBA30G",
-            "qty": "4,000",
-            "note": "해외, EXP 2개월 후 적용",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWLC32X",
-            "qty": "22,000",
+            "lot": "CRWLE19X",
+            "qty": "39,200",
             "note": "해외",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "VXWLA01G",
-            "qty": "10,000",
-            "note": "해외, 12T",
+            "lot": "CRWLE19X",
+            "qty": "4,800",
+            "note": "체코",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "F4WLA92G",
+            "lot": "F4WLA90G",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
@@ -51224,7 +48316,7 @@
             "site": "th"
           },
           {
-            "lot": "F4WLA91G",
+            "lot": "TNWLF01G",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
@@ -51256,10 +48348,10 @@
             "site": "th"
           },
           {
-            "lot": "PSWLU07",
+            "lot": "DDWLH08",
             "qty": "21,250",
             "note": "해외",
-            "cancer": true,
+            "cancer": false,
             "site": "th"
           },
           {
@@ -51307,35 +48399,21 @@
         ],
         "afi_hq": [
           {
-            "lot": "AUZBA30G",
-            "qty": "6,000",
-            "note": "이탈리아, EXP 2개월 후 적용",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AUZBA30G",
-            "qty": "4,000",
-            "note": "해외, EXP 2개월 후 적용",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWLC32X",
-            "qty": "22,000",
+            "lot": "CRWLE19X",
+            "qty": "39,200",
             "note": "해외",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "VXWLA01G",
-            "qty": "10,000",
-            "note": "해외, 12T",
+            "lot": "CRWLE19X",
+            "qty": "4,800",
+            "note": "체코",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "F4WLA92G",
+            "lot": "F4WLA90G",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
@@ -51351,7 +48429,7 @@
             "site": "th"
           },
           {
-            "lot": "F4WLA91G",
+            "lot": "TNWLF01G",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
@@ -51408,7 +48486,7 @@
           {
             "lot": "AAWLF03EX",
             "qty": "21,250",
-            "note": "해외",
+            "note": "브라질",
             "cancer": false,
             "site": "th"
           },
@@ -51441,7 +48519,7 @@
             "site": "th"
           },
           {
-            "lot": "DDWLH08",
+            "lot": "DTSWLG10",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -51478,23 +48556,23 @@
         ],
         "afi": [
           {
-            "lot": "ACWLA46G",
-            "qty": "11,000",
-            "note": "해외",
+            "lot": "AUZBA30G",
+            "qty": "6,000",
+            "note": "이탈리아, EXP 2개월 후 적용",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "ACWLA46G",
-            "qty": "11,000",
-            "note": "국내",
+            "lot": "AUZBA30G",
+            "qty": "4,000",
+            "note": "해외, EXP 2개월 후 적용",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "TNWLF03X",
-            "qty": "22,000",
-            "note": "해외",
+            "lot": "VXWLA01G",
+            "qty": "10,000",
+            "note": "해외, 12T",
             "cancer": false,
             "site": "hq"
           },
@@ -51513,21 +48591,21 @@
             "site": "hq"
           },
           {
-            "lot": "FNWLA34M",
-            "qty": "3,000",
+            "lot": "CKWLB36F",
+            "qty": "22,000",
             "note": "국내",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "PPWLB82X",
+            "lot": "F4WLA91G",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
             "site": "th"
           },
           {
-            "lot": "TNWLF01G",
+            "lot": "F4WLA92G",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
@@ -51554,7 +48632,7 @@
           {
             "lot": "AAWLF03EX",
             "qty": "21,250",
-            "note": "해외",
+            "note": "브라질",
             "cancer": false,
             "site": "th"
           },
@@ -51587,7 +48665,7 @@
             "site": "th"
           },
           {
-            "lot": "DDWLH08",
+            "lot": "DTSWLG10",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -51624,23 +48702,23 @@
         ],
         "afi_hq": [
           {
-            "lot": "ACWLA46G",
-            "qty": "11,000",
-            "note": "해외",
+            "lot": "AUZBA30G",
+            "qty": "6,000",
+            "note": "이탈리아, EXP 2개월 후 적용",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "ACWLA46G",
-            "qty": "11,000",
-            "note": "국내",
+            "lot": "AUZBA30G",
+            "qty": "4,000",
+            "note": "해외, EXP 2개월 후 적용",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "TNWLF03X",
-            "qty": "22,000",
-            "note": "해외",
+            "lot": "VXWLA01G",
+            "qty": "10,000",
+            "note": "해외, 12T",
             "cancer": false,
             "site": "hq"
           },
@@ -51659,8 +48737,8 @@
             "site": "hq"
           },
           {
-            "lot": "FNWLA34M",
-            "qty": "3,000",
+            "lot": "CKWLB36F",
+            "qty": "22,000",
             "note": "국내",
             "cancer": false,
             "site": "hq"
@@ -51668,14 +48746,14 @@
         ],
         "afi_th": [
           {
-            "lot": "PPWLB82X",
+            "lot": "F4WLA91G",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
             "site": "th"
           },
           {
-            "lot": "TNWLF01G",
+            "lot": "F4WLA92G",
             "qty": "22,000",
             "note": "국내",
             "cancer": false,
@@ -51779,7 +48857,7 @@
             "site": "th"
           },
           {
-            "lot": "DTSWLG10",
+            "lot": "TAWLD07EX",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -51807,6 +48885,13 @@
             "site": "th"
           },
           {
+            "lot": "2.4/1.9",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          },
+          {
             "lot": "170,000",
             "qty": null,
             "note": null,
@@ -51816,9 +48901,9 @@
         ],
         "afi": [
           {
-            "lot": "AAWLC33X",
+            "lot": "TSWLA67G",
             "qty": "22,000",
-            "note": "해외",
+            "note": "독일",
             "cancer": false,
             "site": "hq"
           },
@@ -51837,16 +48922,9 @@
             "site": "hq"
           },
           {
-            "lot": "CVWLA50G",
-            "qty": "17,200",
-            "note": "국내",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "CVWLA50G",
-            "qty": "4,800",
-            "note": "해외(기준)",
+            "lot": "TNWLF03X",
+            "qty": "22,000",
+            "note": "해외",
             "cancer": false,
             "site": "hq"
           },
@@ -51865,9 +48943,9 @@
             "site": "th"
           },
           {
-            "lot": "TNWLF02G",
+            "lot": "TNWLF02X",
             "qty": "22,000",
-            "note": "국내",
+            "note": "해외",
             "cancer": false,
             "site": "th"
           }
@@ -51911,7 +48989,7 @@
             "site": "th"
           },
           {
-            "lot": "DTSWLG10",
+            "lot": "TAWLD07EX",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -51939,6 +49017,13 @@
             "site": "th"
           },
           {
+            "lot": "2.4/1.9",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          },
+          {
             "lot": "170,000",
             "qty": null,
             "note": null,
@@ -51948,9 +49033,9 @@
         ],
         "afi_hq": [
           {
-            "lot": "AAWLC33X",
+            "lot": "TSWLA67G",
             "qty": "22,000",
-            "note": "해외",
+            "note": "독일",
             "cancer": false,
             "site": "hq"
           },
@@ -51969,16 +49054,9 @@
             "site": "hq"
           },
           {
-            "lot": "CVWLA50G",
-            "qty": "17,200",
-            "note": "국내",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "CVWLA50G",
-            "qty": "4,800",
-            "note": "해외(기준)",
+            "lot": "TNWLF03X",
+            "qty": "22,000",
+            "note": "해외",
             "cancer": false,
             "site": "hq"
           }
@@ -51999,9 +49077,9 @@
             "site": "th"
           },
           {
-            "lot": "TNWLF02G",
+            "lot": "TNWLF02X",
             "qty": "22,000",
-            "note": "국내",
+            "note": "해외",
             "cancer": false,
             "site": "th"
           }
@@ -52011,15 +49089,29 @@
     },
     "2026-12-16": {
       "std": {
-        "pack": [],
+        "pack": [
+          {
+            "lot": "TNCOWL19_2027.12",
+            "qty": "8",
+            "note": "10까지",
+            "cancer": false
+          }
+        ],
         "dry": []
       },
       "prod": {
         "div": [
           {
             "lot": "CRWLL11",
-            "qty": "85,000",
+            "qty": "80,000",
             "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "CRWLL11",
+            "qty": "5,000",
+            "note": "국내",
             "cancer": false,
             "site": null
           },
@@ -52071,27 +49163,6 @@
             "note": "해외",
             "cancer": true,
             "site": null
-          },
-          {
-            "lot": "VEWLW01E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWLW02E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
-          {
-            "lot": "VEWLW03E",
-            "qty": "840",
-            "note": "해외",
-            "cancer": false,
-            "site": null
           }
         ],
         "ich": [
@@ -52111,8 +49182,15 @@
           },
           {
             "lot": "CRWLL11",
-            "qty": "85,000",
+            "qty": "80,000",
             "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "CRWLL11",
+            "qty": "5,000",
+            "note": "국내",
             "cancer": false,
             "site": "th"
           },
@@ -52133,16 +49211,44 @@
         ],
         "afi": [
           {
-            "lot": "CRWLE20X",
-            "qty": "44,000",
+            "lot": "AAWLC32X",
+            "qty": "22,000",
             "note": "해외",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "TSWLA67G",
+            "lot": "AAWLC33X",
             "qty": "22,000",
-            "note": "독일",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "FNWLA33G",
+            "qty": "960",
+            "note": "이탈리아",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "FNWLA33G",
+            "qty": "2,040",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CVWLA50G",
+            "qty": "17,200",
+            "note": "국내",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CVWLA50G",
+            "qty": "4,800",
+            "note": "해외(기준)",
             "cancer": false,
             "site": "hq"
           },
@@ -52180,8 +49286,15 @@
         "ich_th": [
           {
             "lot": "CRWLL11",
-            "qty": "85,000",
+            "qty": "80,000",
             "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "CRWLL11",
+            "qty": "5,000",
+            "note": "국내",
             "cancer": false,
             "site": "th"
           },
@@ -52202,16 +49315,44 @@
         ],
         "afi_hq": [
           {
-            "lot": "CRWLE20X",
-            "qty": "44,000",
+            "lot": "AAWLC32X",
+            "qty": "22,000",
             "note": "해외",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "TSWLA67G",
+            "lot": "AAWLC33X",
             "qty": "22,000",
-            "note": "독일",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "FNWLA33G",
+            "qty": "960",
+            "note": "이탈리아",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "FNWLA33G",
+            "qty": "2,040",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CVWLA50G",
+            "qty": "17,200",
+            "note": "국내",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CVWLA50G",
+            "qty": "4,800",
+            "note": "해외(기준)",
             "cancer": false,
             "site": "hq"
           }
@@ -52242,13 +49383,6 @@
       },
       "prod": {
         "div": [
-          {
-            "lot": "CRWLL12",
-            "qty": "85,000",
-            "note": "해외",
-            "cancer": false,
-            "site": null
-          },
           {
             "lot": "AAWLG07EX",
             "qty": "1,680",
@@ -52308,14 +49442,7 @@
             "site": "th"
           },
           {
-            "lot": "CRWLL12",
-            "qty": "85,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TAWLD07EX",
+            "lot": "VEWLV10E",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -52329,7 +49456,14 @@
             "site": "th"
           },
           {
-            "lot": "170,000",
+            "lot": "2.6/19",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "85,000",
             "qty": null,
             "note": null,
             "cancer": false,
@@ -52338,21 +49472,14 @@
         ],
         "afi": [
           {
-            "lot": "AAWLC35X",
-            "qty": "22,000",
+            "lot": "CRWLE20X",
+            "qty": "44,000",
             "note": "해외",
             "cancer": false,
             "site": "hq"
           },
           {
             "lot": "PQWLA07G",
-            "qty": "22,000",
-            "note": "파우치포장까지 진행, TQC Plus",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PQWLA08G",
             "qty": "22,000",
             "note": "파우치포장까지 진행, TQC Plus",
             "cancer": false,
@@ -52405,14 +49532,7 @@
             "site": "th"
           },
           {
-            "lot": "CRWLL12",
-            "qty": "85,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "TAWLD07EX",
+            "lot": "VEWLV10E",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -52426,7 +49546,14 @@
             "site": "th"
           },
           {
-            "lot": "170,000",
+            "lot": "2.6/19",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "85,000",
             "qty": null,
             "note": null,
             "cancer": false,
@@ -52435,21 +49562,14 @@
         ],
         "afi_hq": [
           {
-            "lot": "AAWLC35X",
-            "qty": "22,000",
+            "lot": "CRWLE20X",
+            "qty": "44,000",
             "note": "해외",
             "cancer": false,
             "site": "hq"
           },
           {
             "lot": "PQWLA07G",
-            "qty": "22,000",
-            "note": "파우치포장까지 진행, TQC Plus",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "PQWLA08G",
             "qty": "22,000",
             "note": "파우치포장까지 진행, TQC Plus",
             "cancer": false,
@@ -52483,6 +49603,13 @@
       "prod": {
         "div": [
           {
+            "lot": "CRWLL12",
+            "qty": "85,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
             "lot": "PTWLA02V.1",
             "qty": "300",
             "note": "Vet Chroma cPCT시제품, 미국",
@@ -52493,6 +49620,20 @@
             "lot": "PTWLA02V.2",
             "qty": "300",
             "note": "Vet Chroma cPCT시제품, 미국",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "VEWLW01E",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "VEWLW02E",
+            "qty": "840",
+            "note": "해외",
             "cancer": false,
             "site": null
           }
@@ -52527,13 +49668,6 @@
             "site": "th"
           },
           {
-            "lot": "DTSWLG12",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "F4WLX02",
             "qty": "21,250",
             "note": "해외",
@@ -52541,22 +49675,8 @@
             "site": "th"
           },
           {
-            "lot": "VEWLV10E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWLV11E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWLV12E",
-            "qty": "21,250",
+            "lot": "CRWLL12",
+            "qty": "85,000",
             "note": "해외",
             "cancer": false,
             "site": "th"
@@ -52571,29 +49691,50 @@
         ],
         "afi": [
           {
-            "lot": "TQWLB23G",
-            "qty": "44,000",
-            "note": "T-QC Cartridge",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
-            "lot": "AAWLC36X",
-            "qty": "22,000",
-            "note": "해외",
-            "cancer": false,
-            "site": "hq"
-          },
-          {
             "lot": "CRWLE21X",
             "qty": "44,000",
             "note": "독일",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "FNWLA34M",
+            "qty": "3,000",
+            "note": "국내",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "DDWLC98F",
+            "qty": "22,000",
+            "note": "국내",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "BBWLA16G",
+            "qty": "6,400",
+            "note": "해외",
             "cancer": false,
             "site": "th"
           },
           {
             "lot": "BBWLA16G",
-            "qty": "5,000",
+            "qty": "3,600",
+            "note": "이탈리아",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLC35X",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLC36X",
+            "qty": "22,000",
             "note": "해외",
             "cancer": false,
             "site": "th"
@@ -52631,13 +49772,6 @@
             "site": "th"
           },
           {
-            "lot": "DTSWLG12",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "F4WLX02",
             "qty": "21,250",
             "note": "해외",
@@ -52645,22 +49779,8 @@
             "site": "th"
           },
           {
-            "lot": "VEWLV10E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWLV11E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
-            "lot": "VEWLV12E",
-            "qty": "21,250",
+            "lot": "CRWLL12",
+            "qty": "85,000",
             "note": "해외",
             "cancer": false,
             "site": "th"
@@ -52675,31 +49795,52 @@
         ],
         "afi_hq": [
           {
-            "lot": "TQWLB23G",
+            "lot": "CRWLE21X",
             "qty": "44,000",
-            "note": "T-QC Cartridge",
+            "note": "독일",
             "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "AAWLC36X",
+            "lot": "FNWLA34M",
+            "qty": "3,000",
+            "note": "국내",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "DDWLC98F",
             "qty": "22,000",
-            "note": "해외",
+            "note": "국내",
             "cancer": false,
             "site": "hq"
           }
         ],
         "afi_th": [
           {
-            "lot": "CRWLE21X",
-            "qty": "44,000",
-            "note": "독일",
+            "lot": "BBWLA16G",
+            "qty": "6,400",
+            "note": "해외",
             "cancer": false,
             "site": "th"
           },
           {
             "lot": "BBWLA16G",
-            "qty": "5,000",
+            "qty": "3,600",
+            "note": "이탈리아",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLC35X",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLC36X",
+            "qty": "22,000",
             "note": "해외",
             "cancer": false,
             "site": "th"
@@ -52723,15 +49864,43 @@
             "site": null
           },
           {
-            "lot": "ACWLF08E",
+            "lot": "VEWLW03E",
             "qty": "840",
-            "note": "해외(건조)",
+            "note": "해외",
             "cancer": false,
             "site": null
           },
           {
             "lot": "AAWLK07",
             "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAWLG11EX",
+            "qty": "1,680",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAWLG12EX",
+            "qty": "1,680",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAWLH01EX",
+            "qty": "1,680",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAWLH02EX",
+            "qty": "1,680",
             "note": "해외",
             "cancer": false,
             "site": null
@@ -52760,13 +49929,6 @@
             "site": "th"
           },
           {
-            "lot": "ACWLF08E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "AAWLG01EX",
             "qty": "21,250",
             "note": "해외",
@@ -52781,7 +49943,7 @@
             "site": "th"
           },
           {
-            "lot": "DNWLD09E",
+            "lot": "DTSWLG12",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -52802,6 +49964,20 @@
             "site": "th"
           },
           {
+            "lot": "VEWLV11E",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "VEWLV12E",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
             "lot": "170,000",
             "qty": null,
             "note": null,
@@ -52818,17 +49994,17 @@
             "site": "hq"
           },
           {
-            "lot": "PSWLA68X",
+            "lot": "PQWLA08G",
             "qty": "22,000",
-            "note": "독일",
-            "cancer": true,
+            "note": "파우치포장까지 진행, TQC Plus",
+            "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "PSWLA69X",
+            "lot": "NBWLD87G",
             "qty": "22,000",
-            "note": "독일",
-            "cancer": true,
+            "note": "중국,1T",
+            "cancer": false,
             "site": "hq"
           },
           {
@@ -52842,6 +50018,20 @@
             "lot": "NBWLD86G",
             "qty": "22,000",
             "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "FNWLA35G",
+            "qty": "2,040",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "FNWLA35G",
+            "qty": "960",
+            "note": "이탈리아",
             "cancer": false,
             "site": "th"
           }
@@ -52871,13 +50061,6 @@
             "site": "th"
           },
           {
-            "lot": "ACWLF08E",
-            "qty": "21,250",
-            "note": "해외",
-            "cancer": false,
-            "site": "th"
-          },
-          {
             "lot": "AAWLG01EX",
             "qty": "21,250",
             "note": "해외",
@@ -52892,7 +50075,7 @@
             "site": "th"
           },
           {
-            "lot": "DNWLD09E",
+            "lot": "DTSWLG12",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -52913,6 +50096,20 @@
             "site": "th"
           },
           {
+            "lot": "VEWLV11E",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "VEWLV12E",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
             "lot": "170,000",
             "qty": null,
             "note": null,
@@ -52929,17 +50126,17 @@
             "site": "hq"
           },
           {
-            "lot": "PSWLA68X",
+            "lot": "PQWLA08G",
             "qty": "22,000",
-            "note": "독일",
-            "cancer": true,
+            "note": "파우치포장까지 진행, TQC Plus",
+            "cancer": false,
             "site": "hq"
           },
           {
-            "lot": "PSWLA69X",
+            "lot": "NBWLD87G",
             "qty": "22,000",
-            "note": "독일",
-            "cancer": true,
+            "note": "중국,1T",
+            "cancer": false,
             "site": "hq"
           }
         ],
@@ -52955,6 +50152,20 @@
             "lot": "NBWLD86G",
             "qty": "22,000",
             "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "FNWLA35G",
+            "qty": "2,040",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "FNWLA35G",
+            "qty": "960",
+            "note": "이탈리아",
             "cancer": false,
             "site": "th"
           }
@@ -52982,6 +50193,34 @@
             "note": "해외",
             "cancer": false,
             "site": null
+          },
+          {
+            "lot": "HCWLS09EX",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLS10EX",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLS09EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLS10EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
           }
         ],
         "ich": [
@@ -53028,7 +50267,7 @@
             "site": "th"
           },
           {
-            "lot": "DTSWLH03",
+            "lot": "DNWLD09E",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -53036,8 +50275,15 @@
           },
           {
             "lot": "FOWLG06Z",
-            "qty": "21,250",
+            "qty": "20,000",
             "note": "해외",
+            "cancer": true,
+            "site": "th"
+          },
+          {
+            "lot": "FOWLG06Z",
+            "qty": "1,250",
+            "note": "국내",
             "cancer": true,
             "site": "th"
           },
@@ -53049,7 +50295,36 @@
             "site": "th"
           }
         ],
-        "afi": [],
+        "afi": [
+          {
+            "lot": "PSWLA68X",
+            "qty": "22,000",
+            "note": "독일",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "PCWLB18F",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "TAWLA39G",
+            "qty": "22,000",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "INWLA19G",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          }
+        ],
         "ich_hq": [],
         "ich_th": [
           {
@@ -53095,7 +50370,7 @@
             "site": "th"
           },
           {
-            "lot": "DTSWLH03",
+            "lot": "DNWLD09E",
             "qty": "21,250",
             "note": "해외",
             "cancer": false,
@@ -53103,8 +50378,15 @@
           },
           {
             "lot": "FOWLG06Z",
-            "qty": "21,250",
+            "qty": "20,000",
             "note": "해외",
+            "cancer": true,
+            "site": "th"
+          },
+          {
+            "lot": "FOWLG06Z",
+            "qty": "1,250",
+            "note": "국내",
             "cancer": true,
             "site": "th"
           },
@@ -53116,8 +50398,38 @@
             "site": "th"
           }
         ],
-        "afi_hq": [],
-        "afi_th": []
+        "afi_hq": [
+          {
+            "lot": "PSWLA68X",
+            "qty": "22,000",
+            "note": "독일",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "PCWLB18F",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          }
+        ],
+        "afi_th": [
+          {
+            "lot": "TAWLA39G",
+            "qty": "22,000",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "INWLA19G",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          }
+        ]
       },
       "gran": []
     },
@@ -53127,7 +50439,78 @@
         "dry": []
       },
       "prod": {
-        "div": [],
+        "div": [
+          {
+            "lot": "HCWLS11EX",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLS12EX",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLS11EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLS12EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "DTSWLH04",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "DTSWLH05",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "DTSWLH06",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "TGWLS10EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "TGWLS11EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "TGWLS12EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          }
+        ],
         "ich": [
           {
             "lot": "CRWLM01",
@@ -53144,10 +50527,10 @@
             "site": "th"
           },
           {
-            "lot": "DFRWLK03",
+            "lot": "DTSWLH03",
             "qty": "21,250",
             "note": "해외",
-            "cancer": true,
+            "cancer": false,
             "site": "th"
           },
           {
@@ -53160,9 +50543,44 @@
         ],
         "afi": [
           {
-            "lot": "ILWLA32G",
+            "lot": "TNWLF04G",
+            "qty": "22,000",
+            "note": "중국,1T, Tn-I",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "ACWLA46G",
             "qty": "22,000",
             "note": "국내",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "F4WLA93G",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "ILWLA32G",
+            "qty": "17,032",
+            "note": "국내",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "ILWLA32G",
+            "qty": "4,968",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "DDWLD01F",
+            "qty": "22,000",
+            "note": "해외",
             "cancer": false,
             "site": "th"
           }
@@ -53184,10 +50602,10 @@
             "site": "th"
           },
           {
-            "lot": "DFRWLK03",
+            "lot": "DTSWLH03",
             "qty": "21,250",
             "note": "해외",
-            "cancer": true,
+            "cancer": false,
             "site": "th"
           },
           {
@@ -53198,12 +50616,48 @@
             "site": "th"
           }
         ],
-        "afi_hq": [],
+        "afi_hq": [
+          {
+            "lot": "TNWLF04G",
+            "qty": "22,000",
+            "note": "중국,1T, Tn-I",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "ACWLA46G",
+            "qty": "22,000",
+            "note": "국내",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "F4WLA93G",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          }
+        ],
         "afi_th": [
           {
             "lot": "ILWLA32G",
-            "qty": "22,000",
+            "qty": "17,032",
             "note": "국내",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "ILWLA32G",
+            "qty": "4,968",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "DDWLD01F",
+            "qty": "22,000",
+            "note": "해외",
             "cancer": false,
             "site": "th"
           }
@@ -53217,7 +50671,57 @@
         "dry": []
       },
       "prod": {
-        "div": [],
+        "div": [
+          {
+            "lot": "HCWLT01EX",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLT02EX",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "TGWLT01EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "TGWLT02EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "TGWLT03EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLT01EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "HCWLT02EX",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          }
+        ],
         "ich": [
           {
             "lot": "AAWLG07EX",
@@ -53262,10 +50766,10 @@
             "site": "th"
           },
           {
-            "lot": "VEWLW03E",
+            "lot": "DFRWLK03",
             "qty": "21,250",
             "note": "해외",
-            "cancer": false,
+            "cancer": true,
             "site": "th"
           },
           {
@@ -53283,7 +50787,43 @@
             "site": "th"
           }
         ],
-        "afi": [],
+        "afi": [
+          {
+            "lot": "TNWLF05X",
+            "qty": "22,000",
+            "note": "스위스,1T",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "AAWLE79F",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "AAWLE80F",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "NBWLD88G",
+            "qty": "22,000",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TTWLA38X",
+            "qty": "22,000",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          }
+        ],
         "ich_hq": [],
         "ich_th": [
           {
@@ -53329,10 +50869,10 @@
             "site": "th"
           },
           {
-            "lot": "VEWLW03E",
+            "lot": "DFRWLK03",
             "qty": "21,250",
             "note": "해외",
-            "cancer": false,
+            "cancer": true,
             "site": "th"
           },
           {
@@ -53350,8 +50890,45 @@
             "site": "th"
           }
         ],
-        "afi_hq": [],
-        "afi_th": []
+        "afi_hq": [
+          {
+            "lot": "TNWLF05X",
+            "qty": "22,000",
+            "note": "스위스,1T",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "AAWLE79F",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "AAWLE80F",
+            "qty": "22,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          }
+        ],
+        "afi_th": [
+          {
+            "lot": "NBWLD88G",
+            "qty": "22,000",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TTWLA38X",
+            "qty": "22,000",
+            "note": "독일",
+            "cancer": false,
+            "site": "th"
+          }
+        ]
       },
       "gran": []
     },
@@ -53380,6 +50957,62 @@
         "div": [],
         "ich": [
           {
+            "lot": "VEWLW03E",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLG11EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLG12EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLH01EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLH02EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLS09EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLS10EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLS11EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
             "lot": "170,000",
             "qty": null,
             "note": null,
@@ -53390,6 +51023,62 @@
         "afi": [],
         "ich_hq": [],
         "ich_th": [
+          {
+            "lot": "VEWLW03E",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLG11EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLG12EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLH01EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAWLH02EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLS09EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLS10EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLS11EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
           {
             "lot": "170,000",
             "qty": null,
@@ -53412,6 +51101,41 @@
         "div": [],
         "ich": [
           {
+            "lot": "CRWLM02",
+            "qty": "85,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLS12EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLT01EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLT02EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HSWLN03",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": true,
+            "site": "th"
+          },
+          {
             "lot": "170,000",
             "qty": null,
             "note": null,
@@ -53422,6 +51146,41 @@
         "afi": [],
         "ich_hq": [],
         "ich_th": [
+          {
+            "lot": "CRWLM02",
+            "qty": "85,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLS12EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLT01EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HCWLT02EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "HSWLN03",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": true,
+            "site": "th"
+          },
           {
             "lot": "170,000",
             "qty": null,
@@ -53442,6 +51201,761 @@
       },
       "prod": {
         "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2026-12-31": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-01": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [],
+        "ich": [],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-04": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [
+          {
+            "lot": "CRWLM02",
+            "qty": "85,000",
+            "note": "해외(12/29조립)",
+            "cancer": false,
+            "site": null
+          }
+        ],
+        "ich": [
+          {
+            "lot": "DTSWLH04",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "DTSWLH05",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "DTSWLH06",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLS10EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLS11EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLS12EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [
+          {
+            "lot": "DTSWLH04",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "DTSWLH05",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "DTSWLH06",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLS10EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLS11EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLS12EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-06": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [
+          {
+            "lot": "CRZAM03",
+            "qty": "85,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAZAK08",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAZAK09",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAZAK10",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAZAK11",
+            "qty": "21,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          }
+        ],
+        "ich": [
+          {
+            "lot": "CRZAM03",
+            "qty": "85,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "127,500",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [
+          {
+            "lot": "CRZAM03",
+            "qty": "85,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "127,500",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-08": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [
+          {
+            "lot": "CRZAM04",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "CRZAM05",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "CRZAM06",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "CAZAV11AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "CAZAV12AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "CAZAW01AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": null
+          }
+        ],
+        "ich": [
+          {
+            "lot": "CRZAM04",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CRZAM05",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CRZAM06",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CAZAV11AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CAZAV12AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CAZAW01AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi": [],
+        "ich_hq": [
+          {
+            "lot": "CRZAM04",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CRZAM05",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CRZAM06",
+            "qty": "1,000",
+            "note": "해외",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CAZAV11AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CAZAV12AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": "hq"
+          },
+          {
+            "lot": "CAZAW01AC",
+            "qty": "1,000",
+            "note": "중국 200T",
+            "cancer": false,
+            "site": "hq"
+          }
+        ],
+        "ich_th": [
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-05": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [
+          {
+            "lot": "AAZAK08",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAZAK09",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAZAK10",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          },
+          {
+            "lot": "AAZAK11",
+            "qty": "840",
+            "note": "해외",
+            "cancer": false,
+            "site": null
+          }
+        ],
+        "ich": [
+          {
+            "lot": "TGWLT01EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLT02EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLT03EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAZAK08",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAZAK09",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAZAK10",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAZAK11",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [
+          {
+            "lot": "TGWLT01EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLT02EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "TGWLT03EX",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAZAK08",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAZAK09",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAZAK10",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "AAZAK11",
+            "qty": "21,250",
+            "note": "해외",
+            "cancer": false,
+            "site": "th"
+          },
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-11": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [
+          {
+            "lot": "CPZAA02Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": null
+          },
+          {
+            "lot": "CPZAA03Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": null
+          },
+          {
+            "lot": "FOZAA03Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": null
+          },
+          {
+            "lot": "FOZAA04Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": null
+          }
+        ],
+        "ich": [
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-12": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [],
+        "ich": [
+          {
+            "lot": "CPZAA02Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "CPZAA03Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "FOZAA03Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "FOZAA04Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi": [],
+        "ich_hq": [
+          {
+            "lot": "CPZAA02Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "CPZAA03Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "FOZAA03Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": "hq"
+          },
+          {
+            "lot": "FOZAA04Y",
+            "qty": "2,000",
+            "note": "해외, RUO",
+            "cancer": true,
+            "site": "hq"
+          }
+        ],
+        "ich_th": [
+          {
+            "lot": "170,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-07": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [],
+        "ich": [
+          {
+            "lot": "173,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi": [],
+        "ich_hq": [],
+        "ich_th": [
+          {
+            "lot": "173,000",
+            "qty": null,
+            "note": null,
+            "cancer": false,
+            "site": "th"
+          }
+        ],
+        "afi_hq": [],
+        "afi_th": []
+      },
+      "gran": []
+    },
+    "2027-01-13": {
+      "std": {
+        "pack": [],
+        "dry": []
+      },
+      "prod": {
+        "div": [],
         "ich": [
           {
             "lot": "127,500",
@@ -53467,7 +51981,7 @@
       },
       "gran": []
     },
-    "2026-12-31": {
+    "2027-01-14": {
       "std": {
         "pack": [],
         "dry": []
@@ -53499,7 +52013,7 @@
       },
       "gran": []
     },
-    "2027-01-01": {
+    "2027-01-15": {
       "std": {
         "pack": [],
         "dry": []
@@ -53532,7 +52046,7 @@
       "gran": []
     }
   },
-  "curMon": "2026-11-23",
-  "savedAt": "2026-11-25T05:50:52.209Z",
+  "curMon": "2026-11-30",
+  "savedAt": "2026-12-01T02:39:33.891Z",
   "version": 1
 }
